@@ -19,7 +19,6 @@ So far, only tested with:
 - Daily Reflections built from your highlights and notes, emailed to you.
 - Merge highlights from both Kindle and KOReader for the same books
 - Tag books, highlights and notes to connect ideas
-- AI-powered tagging and idea extraction (if you choose to use it)
 - Customisable obsidian templates for book and highlight formatting
 - Smart sync that only adds new highlights
 - Interactive graph view of books, highlights and tags
