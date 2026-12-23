@@ -1,6 +1,6 @@
 {
   "name": "unearthed-koreader",
-  "version": "1.6.1",
+  "version": "1.6.7",
   "description": "KOReader plugin for Unearthed",
   "scripts": {
     "build": "npm run clean && npm run zip-plugin",
@@ -8,7 +8,7 @@
     "zip-plugin": "node scripts/zip-plugin.js"
   },
   "devDependencies": {
-    "rimraf": "^5.0.5",
-    "archiver": "^6.0.1"
+    "archiver": "^6.0.1",
+    "rimraf": "^6.1.6"
   }
 }
